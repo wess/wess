@@ -25,6 +25,14 @@
   <a href="https://github.com/wess/atlas"><img src="assets/atlas.svg" width="400" alt="Atlas — composable building blocks for APIs, apps, and CLIs. Bun / TypeScript. Open repository." /></a>
 </p>
 
+
+<p align="center">
+  <a href="https://moxy.codes">
+    <img src="https://avatars.githubusercontent.com/u/262439123?s=128&amp;v=4" width="56" height="56" alt="" /><br />
+    <b>Moxy</b>
+  </a>
+</p>
+
 <p>
   <picture>
     <source media="(max-width: 600px)" srcset="assets/inventorymobile.svg" />
